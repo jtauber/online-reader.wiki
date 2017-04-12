@@ -12,3 +12,4 @@
 * debugging
 * intra-work nav
 * inter-work nav
+* dictionary entry for selected word
